@@ -36,6 +36,7 @@ import static com.qualcomm.robotcore.hardware.DcMotor.ZeroPowerBehavior.BRAKE;
 
 import androidx.annotation.NonNull;
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.hardware.CRServo;
 import com.qualcomm.robotcore.hardware.DcMotor;
@@ -46,9 +47,6 @@ import com.qualcomm.robotcore.util.ElapsedTime;
 
 import org.firstinspires.ftc.robotcore.external.navigation.AngleUnit;
 import org.firstinspires.ftc.robotcore.external.navigation.DistanceUnit;
-import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode.*;
-
-import java.util.concurrent.TimeUnit;
 
 /*
  * Autonomous file for the goBILDA StarterBot (BIOBUZZ season), MECANUM drive version.
@@ -63,8 +61,8 @@ import java.util.concurrent.TimeUnit;
  *
  * The robot starts against the wall, launches, then drives away from the wall.
  */
-@Autonomous(name="Forwardthenback", group = "robot")
-//@Disabled
+@Autonomous(name="Autonomouslaunchstrafe", group = "robot")
+@Disabled
 public class StarterBotAutolaunchforwardandback extends OpMode {
     /*
      * Launcher velocity in encoder ticks per second (28 ticks/rev motor encoder).
